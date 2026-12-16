@@ -1,4 +1,4 @@
-# CS_2025_project - Chess Memory Game
+# Chess Memory Game
 
 ## Description
 
@@ -35,8 +35,8 @@ CS_2025_project/
 ### 1. Setup
 ```bash
 # Clone repository
-git clone git@github.com:CS-intro-with-Python/cs-project-2025-AssylkhanBalmukhanov.git
-cd CS_2025_project
+git clone git@github.com:AssylkhanBalmukhanov/Chess-Memory-game.git
+cd Chess-Memory-game
 ```
 
 ### 2. Start Application
